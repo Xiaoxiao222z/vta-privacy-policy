@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>隐私政策 - 语音文字识别翻译助手</title>
+<style>
+  :root { color-scheme: light dark; }
+  body { font-family: -apple-system, "Segoe UI", "Microsoft YaHei", sans-serif; line-height: 1.75; max-width: 860px; margin: 0 auto; padding: 40px 24px 80px; color: #1f2328; }
+  @media (prefers-color-scheme: dark) { body { background: #0d1117; color: #e6edf3; } h1,h2 { color: #fff; } h2 { border-bottom: 1px solid #30363d; } table, th, td { border-color: #30363d; } th { background: #161b22; } code { background: #161b22; } }
+  h1 { font-size: 30px; margin-bottom: 4px; }
+  .meta { color: #656d76; font-size: 14px; margin-bottom: 32px; }
+  h2 { font-size: 20px; margin-top: 40px; padding-bottom: 8px; }
+  table { border-collapse: collapse; width: 100%; margin: 16px 0; font-size: 14px; }
+  th, td { border: 1px solid #d0d7de; padding: 10px 12px; text-align: left; vertical-align: top; }
+  th { background: #f6f8fa; }
+  code { background: #f6f8fa; padding: 2px 6px; border-radius: 4px; font-size: 13px; }
+  .tag { display: inline-block; padding: 2px 8px; border-radius: 12px; font-size: 12px; font-weight: 600; }
+  .t-local { background: #dafbe1; color: #116329; } .t-third { background: #fff8c5; color: #7d4e00; } .t-opt { background: #ddf4ff; color: #0a3069; }
+  ul { padding-left: 22px; }
+  li { margin: 6px 0; }
+  .box { border-left: 4px solid #0969da; background: #f6f8fa; padding: 14px 18px; border-radius: 0 6px 6px 0; margin: 18px 0; }
+  .foot { margin-top: 56px; padding-top: 20px; border-top: 1px solid #d0d7de; font-size: 13px; color: #656d76; }
+</style>
+</head>
+<body>
+
+<h1>隐私政策</h1>
+<div class="meta">
+  <strong>扩展名称：</strong>语音文字识别翻译助手（Voice-to-Text Assistant）<br>
+  <strong>适用版本：</strong>1.2.0 及以上<br>
+  <strong>更新日期：</strong>2026 年 12 月 2 日<br>
+  <strong>适用范围：</strong>Chrome Web Store、Edge Add-ons、Firefox Add-ons (AMO) 上架版本
+</div>
+
+<div class="box">
+  <strong>一句话总结：</strong>本扩展<strong>不收集、不上传、不出售、不共享任何用户个人数据</strong>，没有账号体系，没有服务器端数据库，不含广告与行为追踪。所有处理均在你的浏览器本地完成；仅当你主动使用翻译或讯飞语音听写时，所选文本才会发送至你所选择的第三方翻译/识别服务商的接口，且不由本扩展存储。
+</div>
+
+<h2>1. 我们收集哪些信息</h2>
+
+<table>
+  <tr><th>数据类型</th><th>是否收集</th><th>说明</th></tr>
+  <tr><td>个人信息（姓名、邮箱、电话、地址、账号密码）</td><td><span class="tag t-local">不收集</span></td><td>扩展不要求注册，不设账号体系，从不接触此类信息。</td></tr>
+  <tr><td>浏览历史 / 打开的网页地址</td><td><span class="tag t-local">不收集</span></td><td>扩展不读取、不存储、不上报浏览历史或 URL 列表。</td></tr>
+  <tr><td>网页内容（DOM 文本）</td><td><span class="tag t-opt">仅本地临时处理</span></td><td>屏幕取词时仅在你主动触发后读取当前可见页面文本，用于送入 OCR 或翻译；处理完成后不落盘保存。</td></tr>
+  <tr><td>屏幕截图 / 剪贴板内容</td><td><span class="tag t-opt">仅本地临时处理</span></td><td>仅在你主动点击「屏幕取词」时获取，用于识别；不保存原图。</td></tr>
+  <tr><td>语音数据</td><td><span class="tag t-opt">取决于你选择的引擎</span></td><td>详见第 3 节。</td></tr>
+  <tr><td>翻译文本</td><td><span class="tag t-third">发送至第三方</span></td><td>详见第 3 节；文本不由本扩展存储。</td></tr>
+  <tr><td>讯飞 API 凭据</td><td><span class="tag t-local">仅本地存储</span></td><td>仅在你主动填写并保存后存于浏览器本地存储（<code>chrome.storage.local</code>），不上传至任何第三方服务器，不用于统计或分析。</td></tr>
+  <tr><td>统计 / 分析 / 广告标识</td><td><span class="tag t-local">完全没有</span></td><td>扩展不含任何统计 SDK、埋点、广告代码或追踪 Cookie。</td></tr>
+</table>
+
+<h2>2. 数据存储在哪里</h2>
+<p>
+  扩展的全部设置项（例如界面语言、目标语言、OCR 语言、翻译引擎、悬浮球位置、讯飞凭据）保存在浏览器<strong>本地扩展存储</strong>中。
+  清除方式：浏览器扩展管理页 → 移除扩展；或在扩展「选项」页中手动清除对应字段。
+</p>
+<p>
+  扩展<strong>没有</strong>自建服务器、<strong>没有</strong>云端数据库、<strong>没有</strong>用户账号体系，因此不存在"开发者服务器侧收集"的情形。
+</p>
+
+<h2>3. 第三方服务与数据传输</h2>
+<p>
+  下列服务仅在<strong>你主动点击翻译 / 朗读 / 语音识别</strong>时被调用，且<strong>调用哪一个由你在选项页自行选择</strong>。扩展不后台自动调用。
+</p>
+
+<table>
+  <tr><th>服务</th><th>目的</th><th>发送的数据</th><th>端点</th></tr>
+  <tr>
+    <td>Google 翻译<br><span style="color:#656d76">(translate.googleapis.com)</span></td>
+    <td>文本翻译</td>
+    <td>待翻译文本片段、源/目标语言代码</td>
+    <td><code>https://translate.googleapis.com/translate_a/single</code></td>
+  </tr>
+  <tr>
+    <td>MyMemory 翻译<br><span style="color:#656d76">(api.mymemory.translated.net)</span></td>
+    <td>文本翻译（备用引擎）</td>
+    <td>待翻译文本片段、源/目标语言代码</td>
+    <td><code>https://api.mymemory.translated.net/get</code></td>
+  </tr>
+  <tr>
+    <td>必应翻译<br><span style="color:#656d76">(cn.bing.com)</span></td>
+    <td>文本翻译（默认引擎，国内可直连）</td>
+    <td>待翻译文本片段、源/目标语言代码</td>
+    <td><code>https://cn.bing.com/translator</code><br><code>https://cn.bing.com/ttranslatev3</code></td>
+  </tr>
+  <tr>
+    <td>百度语言检测<br><span style="color:#656d76">(fanyi.baidu.com)</span></td>
+    <td>自动识别源语言</td>
+    <td>待检测文本片段</td>
+    <td><code>https://fanyi.baidu.com/langdetect</code></td>
+  </tr>
+  <tr>
+    <td>讯飞开放平台语音听写<br><span style="color:#656d76">(iat-api.xfyun.cn)</span></td>
+    <td>语音转文字（仅 Firefox 版及你主动配置凭据时）</td>
+    <td>音频流、以及由你自行填写的 AppID / APIKey / APISecret 用于鉴权</td>
+    <td><code>wss://iat-api.xfyun.cn</code></td>
+  </tr>
+  <tr>
+    <td>浏览器内置语音识别<br><span style="color:#656d76">(Chromium / Firefox 内置)</span></td>
+    <td>语音转文字（默认引擎）</td>
+    <td>音频流交由浏览器厂商的语音服务处理</td>
+    <td>由浏览器实现决定</td>
+  </tr>
+</table>
+
+<div class="box">
+  <strong>关于第三方服务的独立政策：</strong>
+  上述服务由 Google、MyMemory、Microsoft、百度、讯飞独立运营并受其自身隐私政策约束，扩展开发者无法控制其数据处理方式。
+  请在启用前阅读对应服务商的隐私政策。若你不希望文本离开本机，可将「翻译引擎」设为不可用/不启用相关功能，
+  此时扩展仍可完全离线使用屏幕取词（本地 OCR）、朗读与导出。
+</div>
+
+<h2>4. 本地处理能力（不产生网络传输）</h2>
+<p>以下功能<strong>完全在你的设备上运行，不产生任何网络传输</strong>：</p>
+<ul>
+  <li><strong>整页 / 屏幕 OCR 文字识别</strong>：使用打包在扩展内的 Tesseract.js 引擎与语言包（<code>chi_sim</code>、<code>eng</code> 等），语言数据文件随扩展一同安装在本地，不从网络下载。</li>
+  <li><strong>PDF 文本提取</strong>：使用打包在扩展内的 PDF.js 解析器，在本地解析 PDF 并提取文本。</li>
+  <li><strong>文本朗读</strong>：使用浏览器内置的语音合成（SpeechSynthesis）接口。</li>
+  <li><strong>导入 TXT / Markdown / HTML / PDF 的文本解析</strong>：在本地完成。</li>
+  <li><strong>语音口令（Voice Commands）</strong>：命令匹配在本地完成；命令执行可选择交由扩展内的本地推理模块或你所选引擎处理。</li>
+</ul>
+<p>
+  扩展<strong>不含任何远程托管代码</strong>：全部脚本、引擎与语言包均包含在商店发布包内，运行时不会从任何服务器下载并执行代码。
+</p>
+
+<h2>5. 权限用途说明</h2>
+<table>
+  <tr><th>权限</th><th>用途</th><th>必要性</th></tr>
+  <tr><td><code>&lt;all_urls&gt;</code>（主机权限）</td><td>在任意网页注入悬浮球并读取当前可见文本以实现「屏幕取词 / 整页 OCR」。</td><td>核心功能所需</td></tr>
+  <tr><td><code>activeTab</code></td><td>在用户主动点击扩展图标时获得当前标签页的临时访问权限。</td><td>核心功能所需</td></tr>
+  <tr><td><code>scripting</code></td><td>按需在页面中注入取词脚本以读取选中/可见文本。</td><td>核心功能所需</td></tr>
+  <tr><td><code>storage</code></td><td>保存设置项与（可选的）讯飞凭据于浏览器本地。</td><td>核心功能所需</td></tr>
+  <tr><td><code>clipboardRead</code> / <code>clipboardWrite</code></td><td>读取剪贴板文本以便翻译；将识别/翻译结果写回剪贴板。</td><td>核心功能所需</td></tr>
+  <tr><td><code>downloads</code></td><td>导出识别或翻译结果为文本文件。</td><td>导出功能所需</td></tr>
+  <tr><td><code>offscreen</code></td><td>（仅 Chromium 版）在离屏文档中运行本地 OCR 引擎，以便进行像素级图像处理。</td><td>OCR 功能所需</td></tr>
+</table>
+
+<h2>6. 儿童隐私</h2>
+<p>本扩展不面向儿童定向，也不收集儿童的任何个人信息。由于扩展不收集个人信息，第 3 节所述的数据传输仅在你本人主动使用时发生。</p>
+
+<h2>7. 用户权利与数据删除</h2>
+<ul>
+  <li><strong>访问与更正：</strong>在扩展「选项」页中可查看与修改全部设置项。</li>
+  <li><strong>删除：</strong>卸载扩展即彻底删除其在本地存储的全部数据（含讯飞凭据）。也可用浏览器设置中的「清除扩展数据」功能。</li>
+  <li><strong>撤回第三方处理：</strong>停止使用对应的翻译/语音服务即可；扩展不会在后台继续传输数据。</li>
+</ul>
+
+<h2>8. 变更</h2>
+<p>本隐私政策如有变更，将随扩展更新一并更新版本号与更新日期，并在商店页面的「版本说明」中说明变更要点。继续使用即视为接受更新后的政策。</p>
+
+<h2>9. 联系方式</h2>
+<p>
+  如对本隐私政策或扩展有任何疑问，请通过扩展商店页面的「开发者联系方式」或扩展「选项」页中提供的邮箱与我们联系。
+  我们将在合理期限内（通常 7 个工作日）回复。
+</p>
+
+<div class="foot">
+  <p>本政策依据以下事实编写，并与扩展 v1.2.0 的实际实现保持一致：</p>
+  <ul>
+    <li>扩展包内全部逻辑文件均位于发布包中，无远程代码加载；</li>
+    <li>外部网络端点经全量静态扫描确认，共 6 个（见第 3 节表格）；</li>
+    <li>持久化仅使用 <code>chrome.storage.local</code>，无 Cookie、无 IndexedDB、无账号体系。</li>
+  </ul>
+</div>
+
+</body>
+</html>
